@@ -8,6 +8,9 @@ public class Background : MonoBehaviour
 
     void Update()
     {
-        _scrollingBG.uvRect = new Rect(_scrollingBG.uvRect.position + new Vector2(_x, _y) * Time.deltaTime, _scrollingBG.uvRect.size);
+        if (_scrollingBG != null)
+        {
+            _scrollingBG.uvRect = new Rect(_scrollingBG.uvRect.position + new Vector2(_x, _y) * Time.deltaTime, _scrollingBG.uvRect.size);
+        }
     }
 }
