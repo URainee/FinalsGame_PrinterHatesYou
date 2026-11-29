@@ -488,6 +488,8 @@ MonoBehaviour:
   - "Oh, well. There\u2019s always next semester."
   textSpeed: 0.1
   sceneToLoad: MainMenu
+  _loadNewMusic: 1
+  _musicIndex: 3
 --- !u!114 &1918779309
 MonoBehaviour:
   m_ObjectHideFlags: 0

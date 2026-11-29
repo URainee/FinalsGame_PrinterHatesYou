@@ -14,6 +14,7 @@ public class AudioSystem : MonoBehaviour
 {
     [Header("Audio Sources")]
     [SerializeField] private AudioSource _loopAudioSource;
+    [SerializeField] private AudioSource _musicAudioSource;
 
     [SerializeField] private SoundList[] _soundList;
     public static AudioSystem Instance { get; private set; }
@@ -76,7 +77,7 @@ public class AudioSystem : MonoBehaviour
 
     public void KillLoopSound(SoundType sound, int soundIndex, float volume = 1)
     {
-        if (_loopAudioSource != null && _loopAudioSource == true)
+        if (_loopAudioSource != null && _loopAudioSource.loop == true)
         {
             _loopAudioSource.Stop();
 
@@ -84,9 +85,32 @@ public class AudioSystem : MonoBehaviour
         }
     }
 
-    //*
-    //Look into how to make a looping audio clip!
-    //*
+    public void PlayMusic(SoundType sound, int soundIndex, float volume = 1)
+    {
+        if (_musicAudioSource != null)
+        {
+            _musicAudioSource.Stop();
+
+            _musicAudioSource.loop = true;
+
+            AudioClip[] clips = _soundList[(int)sound].Sounds;
+            AudioClip clip = clips[soundIndex];
+
+            _musicAudioSource.clip = clip;
+
+            _musicAudioSource.Play();
+        }
+    }
+
+    public void KillMusic()
+    {
+        if ( _musicAudioSource != null && _musicAudioSource.loop == true)
+        {
+            _musicAudioSource.Stop();
+
+            _musicAudioSource.loop = false;
+        }
+    }
 }
 
 [Serializable]

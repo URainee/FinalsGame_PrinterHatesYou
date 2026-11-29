@@ -41,7 +41,7 @@ public class GameManager : MonoBehaviour
 
     void Start()
     {
-        // Time.timeScale = 1.0f;
+        Time.timeScale = 1.0f; // it was commented out before...checking if I need to leave it avail or not
 
         // Makes sure that if the game comes from a scene where
         // timescale is set 0, then it opens to a timescale
@@ -50,6 +50,9 @@ public class GameManager : MonoBehaviour
         _hasEnding = false;
 
         _score = 0;
+
+        AudioSystem.Instance.KillMusic();
+        AudioSystem.Instance.PlayMusic(SoundType.MUSIC, 1);
     }
 
     private void Update()
@@ -104,6 +107,8 @@ public class GameManager : MonoBehaviour
             }
 
             UIManager.Instance.GameEnd(choice); // Runs code to load ending scene
+
+            AudioSystem.Instance.KillMusic();
 
             Time.timeScale = 0f;
         }

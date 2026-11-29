@@ -9,6 +9,8 @@ public class Dialogue : MonoBehaviour
     public string[] lines;
     public float textSpeed;
     public string sceneToLoad;
+    [SerializeField] private bool _loadNewMusic;
+    [SerializeField] private int _musicIndex;
 
     private int index; 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -16,6 +18,12 @@ public class Dialogue : MonoBehaviour
     {
         Time.timeScale = 1f;
         textComponent.text = string.Empty;
+
+        if (_loadNewMusic == true)
+        {
+            AudioSystem.Instance.PlayMusic(SoundType.MUSIC, _musicIndex);
+        }
+
         StartDialogue();
     }
 

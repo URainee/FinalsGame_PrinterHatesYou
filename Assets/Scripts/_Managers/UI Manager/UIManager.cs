@@ -105,11 +105,9 @@ public class UIManager : MonoBehaviour
     
     public void GameEnd(int passEndingID)
     {
-        Debug.Log("End Test One");
         if (OnGameEnd != null)
         {
             OnGameEnd(passEndingID);
-            Debug.Log("End Test Two");
         }
     } 
 }

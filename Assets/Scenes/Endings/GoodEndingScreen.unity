@@ -490,6 +490,8 @@ MonoBehaviour:
   - . . .Right?!
   textSpeed: 0.1
   sceneToLoad: MainMenu
+  _loadNewMusic: 1
+  _musicIndex: 2
 --- !u!114 &1918779309
 MonoBehaviour:
   m_ObjectHideFlags: 0
