@@ -8,22 +8,20 @@ public enum SoundType
     MUSIC,
 }
 
-[RequireComponent(typeof(AudioSource))]
-
 public class AudioSystem : MonoBehaviour
 {
     [Header("Audio Sources")]
+    [SerializeField] private AudioSource _sfxAudioSource;
     [SerializeField] private AudioSource _loopAudioSource;
     [SerializeField] private AudioSource _musicAudioSource;
+    public AudioSource SFXAudioSource { get { return _sfxAudioSource; } set { _sfxAudioSource = value; } } 
+    public AudioSource LoopAudioSource { get { return _loopAudioSource; } set { _loopAudioSource = value; } }
+    public AudioSource MusicAudioSource { get { return _musicAudioSource; } set { _musicAudioSource = value; } }
 
     [SerializeField] private SoundList[] _soundList;
     public static AudioSystem Instance { get; private set; }
-    private AudioSource _audioSource;
-
 
     public SoundList[] SoundList { get { return _soundList; } }
-
-    public AudioSource AudioSource { get { return _audioSource; } } // check if the getter and setter works
 
     private void Awake()
     {
@@ -36,15 +34,13 @@ public class AudioSystem : MonoBehaviour
         Instance = this;
 
         DontDestroyOnLoad(this.gameObject);
-
-        // can't call DestroyOnLoad if in Editor Script...! 
-
-        _audioSource = GetComponent<AudioSource>();
     }
 
     private void Start()
     {
-        Instance.AudioSource.loop = false;
+        _sfxAudioSource.loop = false;
+        
+        // Instance.AudioSource.loop = false;
     }
 
     public void PlaySound(SoundType sound, int soundIndex, float volume = 1) 
@@ -55,7 +51,8 @@ public class AudioSystem : MonoBehaviour
 
         AudioClip[] clips = Instance.SoundList[(int)sound].Sounds;
         AudioClip clip = clips[soundIndex];
-        Instance.AudioSource.PlayOneShot(clip, volume);
+        _sfxAudioSource.PlayOneShot(clip, volume);
+        //Instance.AudioSource.PlayOneShot(clip, volume);
     }
 
     public void PlayLoopSound(SoundType sound, int soundIndex, float volume = 1)

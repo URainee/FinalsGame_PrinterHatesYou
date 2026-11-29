@@ -258,7 +258,7 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!1 &7467222639409450550
+--- !u!1 &6322218493962245425
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -266,76 +266,37 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 8566670035839242821}
-  - component: {fileID: 744584751471334496}
-  - component: {fileID: 1257768238504257949}
+  - component: {fileID: 6651722437836882767}
+  - component: {fileID: 2630221815801715378}
   m_Layer: 0
-  m_Name: Audio System
+  m_Name: SFX Audio Source
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &8566670035839242821
+--- !u!4 &6651722437836882767
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7467222639409450550}
+  m_GameObject: {fileID: 6322218493962245425}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.13227, y: 0.37907, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1397318740004342349}
-  - {fileID: 2047346454140299545}
-  m_Father: {fileID: 0}
+  m_Children: []
+  m_Father: {fileID: 8566670035839242821}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &744584751471334496
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7467222639409450550}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5bff8fd5f471cdf4d80dacd5a45131b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem
-  _loopAudioSource: {fileID: 7005404969964879546}
-  _musicAudioSource: {fileID: 8859065675446897461}
-  _soundList:
-  - Name: SFX
-    _sounds:
-    - {fileID: 8300000, guid: bdf05adc6cda8054f954fcd5f1dbfea0, type: 3}
-    - {fileID: 8300000, guid: d012dcf73cee218479b13eb68ea9fa8d, type: 3}
-    - {fileID: 8300000, guid: 70c8013adb4349043b61c640bb8a6484, type: 3}
-    - {fileID: 8300000, guid: c00529efa4d11c944acef25e39837355, type: 3}
-    - {fileID: 8300000, guid: ac187e67321a13a49aa415ac97bf7a1e, type: 3}
-    - {fileID: 8300000, guid: a343b886d5d7f374787bc4d94385c928, type: 3}
-    - {fileID: 8300000, guid: 2e2707095d7b3ce45a4a4304ea6bd978, type: 3}
-    - {fileID: 8300000, guid: c5d88d5645ab16549b97ff59539c980d, type: 3}
-  - Name: UI
-    _sounds:
-    - {fileID: 8300000, guid: 1cf3024e3ee1658418221ec00974a8db, type: 3}
-    - {fileID: 8300000, guid: 66ad313a05fc2694aaa994825e0cb904, type: 3}
-    - {fileID: 8300000, guid: 70a7396f0134e1440b395d90641f9012, type: 3}
-  - Name: MUSIC
-    _sounds:
-    - {fileID: 8300000, guid: 163f8912602e89643ad30e838e1999c7, type: 3}
-    - {fileID: 8300000, guid: b6dccf331ddfb334c9426304b9384eb5, type: 3}
-    - {fileID: 8300000, guid: 607e35d1e2a568c4b8d1542ceb876150, type: 3}
-    - {fileID: 8300000, guid: e3c4807df161e46459a32188a5ea689d, type: 3}
---- !u!82 &1257768238504257949
+--- !u!82 &2630221815801715378
 AudioSource:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7467222639409450550}
+  m_GameObject: {fileID: 6322218493962245425}
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
@@ -426,3 +387,75 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1 &7467222639409450550
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8566670035839242821}
+  - component: {fileID: 744584751471334496}
+  m_Layer: 0
+  m_Name: Audio System
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8566670035839242821
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7467222639409450550}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.13227, y: 0.37907, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6651722437836882767}
+  - {fileID: 1397318740004342349}
+  - {fileID: 2047346454140299545}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &744584751471334496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7467222639409450550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bff8fd5f471cdf4d80dacd5a45131b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem
+  _sfxAudioSource: {fileID: 2630221815801715378}
+  _loopAudioSource: {fileID: 7005404969964879546}
+  _musicAudioSource: {fileID: 8859065675446897461}
+  _soundList:
+  - Name: SFX
+    _sounds:
+    - {fileID: 8300000, guid: bdf05adc6cda8054f954fcd5f1dbfea0, type: 3}
+    - {fileID: 8300000, guid: d012dcf73cee218479b13eb68ea9fa8d, type: 3}
+    - {fileID: 8300000, guid: 70c8013adb4349043b61c640bb8a6484, type: 3}
+    - {fileID: 8300000, guid: c00529efa4d11c944acef25e39837355, type: 3}
+    - {fileID: 8300000, guid: ac187e67321a13a49aa415ac97bf7a1e, type: 3}
+    - {fileID: 8300000, guid: a343b886d5d7f374787bc4d94385c928, type: 3}
+    - {fileID: 8300000, guid: 2e2707095d7b3ce45a4a4304ea6bd978, type: 3}
+    - {fileID: 8300000, guid: c5d88d5645ab16549b97ff59539c980d, type: 3}
+  - Name: UI
+    _sounds:
+    - {fileID: 8300000, guid: 1cf3024e3ee1658418221ec00974a8db, type: 3}
+    - {fileID: 8300000, guid: 66ad313a05fc2694aaa994825e0cb904, type: 3}
+    - {fileID: 8300000, guid: 70a7396f0134e1440b395d90641f9012, type: 3}
+  - Name: MUSIC
+    _sounds:
+    - {fileID: 8300000, guid: 163f8912602e89643ad30e838e1999c7, type: 3}
+    - {fileID: 8300000, guid: b6dccf331ddfb334c9426304b9384eb5, type: 3}
+    - {fileID: 8300000, guid: 607e35d1e2a568c4b8d1542ceb876150, type: 3}
+    - {fileID: 8300000, guid: e3c4807df161e46459a32188a5ea689d, type: 3}

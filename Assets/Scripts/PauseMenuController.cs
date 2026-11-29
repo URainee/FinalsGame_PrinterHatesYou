@@ -3,6 +3,9 @@ using UnityEngine;
 
 public class PauseMenuController : MonoBehaviour
 {
+    private float _savedSFXVolume;
+    private float _savedLoopVolume;
+
     public RectTransform[] pauseMenu;
     public float slideDuration = 0.6f;
     public float delayBetweenPauseMenu = 0.2f;
@@ -34,6 +37,12 @@ public class PauseMenuController : MonoBehaviour
 
     public void PauseGame()
     {
+        _savedSFXVolume = AudioSystem.Instance.SFXAudioSource.volume;
+        _savedLoopVolume = AudioSystem.Instance.LoopAudioSource.volume;
+
+        AudioSystem.Instance.SFXAudioSource.volume = 0f;
+        AudioSystem.Instance.LoopAudioSource.volume = 0f;
+
         Time.timeScale = 0f;
 
         for (int i = 0; i < pauseMenu.Length; i++)
@@ -73,7 +82,14 @@ public class PauseMenuController : MonoBehaviour
             ); */
         }
 
-        currentTween.OnComplete(() => Time.timeScale = 1f);
+        currentTween.OnComplete(() =>
+        {
+            Time.timeScale = 1f;
+            AudioSystem.Instance.SFXAudioSource.volume = _savedSFXVolume;
+            AudioSystem.Instance.LoopAudioSource.volume = _savedLoopVolume;
+            _savedSFXVolume = 0f;
+            _savedLoopVolume = 0f;
+        });
 
         //clears the currentTween reference
         currentTween.OnKill(() => currentTween = null);
