@@ -49,11 +49,14 @@ public class PauseMenuController : MonoBehaviour
         {
             if (pauseMenu[i] == null) continue;
 
+            pauseMenu[i].DOKill();
+
             pauseMenu[i].DOAnchorPos(targetPositions[i], slideDuration)
                         .SetEase(Ease.OutBack)
                         .SetDelay(i * delayBetweenPauseMenu)
                         .SetUpdate(true);
         }
+
     }
 
     public void ResumeGame()

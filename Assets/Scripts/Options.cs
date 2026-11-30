@@ -13,11 +13,14 @@ public class Options : MonoBehaviour
 
     public void SlideIn()
     {
+        optionsPanel.DOKill();
+
         optionsCanvasGroup.interactable = false;
         optionsCanvasGroup.blocksRaycasts = false;
 
         optionsPanel.DOAnchorPos(shownPosition, slideDuration)
             .SetEase(Ease.OutCubic)
+            .SetUpdate(true)
             .OnComplete(() =>
             {
                 optionsCanvasGroup.interactable = true;
@@ -27,10 +30,13 @@ public class Options : MonoBehaviour
 
     public void SlideOut()
     {
+        optionsPanel.DOKill();
+
         optionsCanvasGroup.interactable = false;
         optionsCanvasGroup.blocksRaycasts = false;
 
         optionsPanel.DOAnchorPos(hiddenPosition, slideDuration)
-            .SetEase(Ease.InCubic);
+            .SetEase(Ease.InCubic)
+            .SetUpdate(true);
     }
 }
