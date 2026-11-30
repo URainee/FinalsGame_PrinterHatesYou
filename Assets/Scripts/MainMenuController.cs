@@ -27,6 +27,7 @@ public class MainMenuController : MonoBehaviour
 
     public void Quit()
     {
+        Debug.Log("Game Quit");
         Application.Quit();
     }
 }

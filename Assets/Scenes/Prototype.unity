@@ -538,8 +538,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddf2b8a59ae135649b54427feec33176, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  _targetScore: 1
-  _startMinutes: 1
+  _targetScore: 3
+  _startMinutes: 3
 --- !u!4 &112992654
 Transform:
   m_ObjectHideFlags: 0
@@ -715,7 +715,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2048092457}
         m_TargetAssemblyTypeName: PauseMenuController, Assembly-CSharp
-        m_MethodName: ResumeGame
+        m_MethodName: RestartGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1204,6 +1204,71 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 326563671}
   m_CullTransparentMesh: 1
+--- !u!1001 &418035209
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 788.1106
+      objectReference: {fileID: 0}
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 591.352
+      objectReference: {fileID: 0}
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6022400301559187851, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7179555199728994659, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: _sfxSlider
+      value: 
+      objectReference: {fileID: 1096633256}
+    - target: {fileID: 7179555199728994659, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: _musicSlider
+      value: 
+      objectReference: {fileID: 1096633255}
+    - target: {fileID: 9138374574204004852, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
+      propertyPath: m_Name
+      value: Settings System
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 48b56d725b2fab5439c9072f7e82d652, type: 3}
 --- !u!1 &491686370
 GameObject:
   m_ObjectHideFlags: 0
@@ -3367,6 +3432,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Options Draft
       objectReference: {fileID: 0}
+    - target: {fileID: 8094091617150306940, guid: ab04a52a27f6f74458d98a5825e87c4d, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8107691873634295921, guid: ab04a52a27f6f74458d98a5825e87c4d, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -3472,6 +3541,28 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 2146166966}
   m_SourcePrefab: {fileID: 100100000, guid: ab04a52a27f6f74458d98a5825e87c4d, type: 3}
+--- !u!114 &1096633255 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1726926034591867248, guid: ab04a52a27f6f74458d98a5825e87c4d, type: 3}
+  m_PrefabInstance: {fileID: 1096633254}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
+--- !u!114 &1096633256 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3373844225932035712, guid: ab04a52a27f6f74458d98a5825e87c4d, type: 3}
+  m_PrefabInstance: {fileID: 1096633254}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1100862232
 GameObject:
   m_ObjectHideFlags: 0
@@ -8015,4 +8106,5 @@ SceneRoots:
   - {fileID: 1135384310}
   - {fileID: 1720068477}
   - {fileID: 307773933}
+  - {fileID: 418035209}
   - {fileID: 243379805987254778}

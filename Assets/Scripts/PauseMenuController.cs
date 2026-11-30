@@ -1,5 +1,6 @@
 using DG.Tweening;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PauseMenuController : MonoBehaviour
 {
@@ -98,5 +99,12 @@ public class PauseMenuController : MonoBehaviour
         currentTween.OnKill(() => currentTween = null);
 
         //sequence.OnComplete(() => Time.timeScale = 1f);
+    }
+
+    public void RestartGame()
+    {
+        Time.timeScale = 1.0f;
+
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }
