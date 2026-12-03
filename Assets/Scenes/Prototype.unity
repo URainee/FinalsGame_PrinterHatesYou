@@ -442,8 +442,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -3496,6 +3496,7 @@ GameObject:
   - component: {fileID: 1079905647}
   - component: {fileID: 1079905648}
   - component: {fileID: 1079905649}
+  - component: {fileID: 1079905651}
   m_Layer: 5
   m_Name: Score Counter
   m_TagString: Untagged
@@ -3521,8 +3522,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 271.76, y: 58}
-  m_SizeDelta: {x: 434.5257, y: 518.3972}
+  m_AnchoredPosition: {x: 271.76, y: 208}
+  m_SizeDelta: {x: 434.5257, y: 244.0648}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1079905648
 MonoBehaviour:
@@ -3537,10 +3538,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.VerticalLayoutGroup
   m_Padding:
-    m_Left: 0
-    m_Right: 0
-    m_Top: 0
-    m_Bottom: 0
+    m_Left: 10
+    m_Right: 10
+    m_Top: 10
+    m_Bottom: 10
   m_ChildAlignment: 0
   m_Spacing: 20
   m_ChildForceExpandWidth: 0
@@ -3563,6 +3564,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreCounter
   _scoreCounter: {fileID: 1508277770}
+--- !u!222 &1079905651
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079905646}
+  m_CullTransparentMesh: 1
 --- !u!1001 &1096633254
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5233,8 +5242,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
