@@ -4,10 +4,6 @@ using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
-    //*
-    // As of November 14, 2026...it is UNFINISHED
-    //*
-
     public static GameManager Instance { get; private set; }
 
     private enum Endings
@@ -70,6 +66,8 @@ public class GameManager : MonoBehaviour
         {
             _score++;
         }
+
+        UIManager.Instance.Score(_score, _targetScore);
 
         if(_score == _targetScore)
         {

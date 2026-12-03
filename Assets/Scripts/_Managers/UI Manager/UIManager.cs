@@ -23,6 +23,8 @@ public class UIManager : MonoBehaviour
 
     public event Action<int> OnGameEnd;
 
+    public event Action<int, int> OnScore;
+
     //*
     //MonoBehavior Functions
     //*
@@ -110,4 +112,12 @@ public class UIManager : MonoBehaviour
             OnGameEnd(passEndingID);
         }
     } 
+
+    public void Score(int passScore, int passMax)
+    {
+        if (OnScore != null)
+        {
+            OnScore(passScore, passMax);
+        }
+    }
 }
